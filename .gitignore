@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: Copyright Logically Magic Inc. <hello@logicallymagic.com>
+# SPDX-FileCopyrightText: Copyright Hamid Jahanzad <Hamid@Jahanzad.com>
+# SPDX-FileCopyrightText: Copyright Contributors to the LLM8
+# SPDX-License-Identifier: Apache-2.0
+
+# Child repositories - independent GitHub repos placed alongside on disk.
+# The group repo tracks ONLY the group-level docs + build files.
+/llm8-*/
+
+# Local environment (never commit secrets/DSNs)
+/.env
+
+# Editor / OS noise
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local org-repo clone (never commit)
+/.github/
+
+# Tool-owned runtime state (agent scratch lives under /tmp/)
+/.tmp/
